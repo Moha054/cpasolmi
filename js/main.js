@@ -6,8 +6,8 @@ const page = document.documentElement;
 const languageButton = document.getElementById("language-button");
 
 const pageTitles = {
-  ar: "شركة معاذ السلمي",
-  en: "AlSolmi Chartered Accountants & Consultants",
+  ar: "شركة معاذ بن محمد السلمي | محاسبون قانونيون في الرياض",
+  en: "Muath Bin Mohammed AlSolmi Company | Chartered Accountants in Riyadh",
 };
 
 function setLanguage(language) {
